@@ -27,6 +27,7 @@
           <li><a href="metaphor.html" data-page="metaphor.html">System Metaphor</a></li>
           <li><a href="testplan.html" data-page="testplan.html">Test Plan</a></li>
           <li><a href="deliverables.html" data-page="deliverables.html">Deliverables Index</a></li>
+          <li><a href="presentation-materials.html" data-page="presentation-materials.html">Presentation Materials</a></li>
           <li><a href="handoff.html" data-page="handoff.html">Project Handoff</a></li>
           <li><a href="documentation-plan.html" data-page="documentation-plan.html">Documentation Plan</a></li>
           <li><a href="timeline.html" data-page="timeline.html">Project Timeline</a></li>
@@ -67,11 +68,92 @@
       <p>They reused untested code, relied solely on software for safety, wrote cryptic error messages, and dismissed early injury reports instead of investigating them. The ethical failure is negligence: when software can kill, professionals have a duty to verify rigorously and respond honestly to incidents.</p>
     </div>
   </section>
+
+  <section class="section" id="ethics-2-revised-analysis">
+    <div class="col">
+      <h2>Ethics 2: Revised analysis</h2>
+      <p><strong>Meeting attendees:</strong> Kevin Peng, Will Minor, Aditya Vardhan Veerathu, and Monish Sounder.</p>
+
+      <h3>Navier-Stokes priority controversy</h3>
+      <h4>1. Legal or ethical?</h4>
+      <p>Likely legal, but unethical. OpenAI may have used private data to build a proof for the Navier-Stokes problem, which is unethical. The legality, however, is contestable. Misusing user data is against the law, but the users were deidentified, and the underlying research was not copyrighted. A legal challenge would therefore likely favor OpenAI. In addition, because AI is a new technology, the law has not yet caught up with issues related to AI misuse.</p>
+      <h4>2. Are there any moral issues?</h4>
+      <p>No. On a moral spectrum, this case is black and white. It is widely recognized that OpenAI's actions were wrong, both ethically and morally.</p>
+      <h4>3. Which ACM principles?</h4>
+      <ul>
+        <li><strong>1.2 Avoid harm:</strong> The researchers had their contributions taken without compensation, and this was a foreseeable and preventable outcome.</li>
+        <li><strong>1.3 Be honest and trustworthy:</strong> OpenAI broke the researchers' trust when it used their material without permission.</li>
+        <li><strong>1.5 Respect the work required to produce new ideas, inventions, creative works, and computing artifacts:</strong> OpenAI presented the work as its own without proper attribution to the authors.</li>
+        <li><strong>1.6 Respect privacy:</strong> The AI agents accessed codebases that were meant to be private, without permission.</li>
+      </ul>
+      <h4>4. What do the four lenses say?</h4>
+      <ul>
+        <li><strong>Consequences:</strong> The announcement gave OpenAI the headline, but it produced a trust crisis, an open letter from Fields Medalists, and disputed proof claims. The net harm to the field and to OpenAI's standing outweighs the gain.</li>
+        <li><strong>Duties:</strong> OpenAI owed attribution to the mathematicians whose unpublished work its users' data may have drawn on. It also proposed removing Alpöge's authorship, which breaches that duty.</li>
+        <li><strong>Character:</strong> A person with integrity would not announce a result over collaborators who asked to be included, and would not drop a co-author to avoid a conflict of interest.</li>
+        <li><strong>Fairness:</strong> The costs (unpublished work used and credit lost) fell on the mathematicians, while the benefits went to the party with about $15 million of compute. Few would accept that trade without knowing which side they would be on.</li>
+      </ul>
+      <p>All four lenses find the choice <strong>wrong</strong>, which makes this a clear case of wrongdoing rather than a hard dilemma.</p>
+      <h4>5. Who decided, and who paid?</h4>
+      <p>OpenAI made the key decisions. It started the 88-hour, 10,000-agent run on 1 September after hearing rumors that Anthropic had solved Millennium Prize problems. It then announced its result at noon on 8 September, even though Buckmaster had objected.</p>
+      <p>Buckmaster and Alpöge carried most of the risk. After working on the Navier-Stokes extension for a year, they lost the chance to finish it themselves. OpenAI paid millions of dollars in compute and took a hit to its reputation, but it chose to bear those costs. The Codex data had, at most, weak consent: it came through general terms of service, not informed agreement. OpenAI first said it "could not rule out" indirect influence, and later said that inputs submitted after 3 July could not have affected the system.</p>
+      <h4>6. Where should an engineer have acted?</h4>
+      <p>Steps 5–7, between the 6 September meeting with Buckmaster and OpenAI's noon announcement on 8 September. The right person was an engineer on the Navier-Stokes run team, or the unnamed OpenAI mathematician who attended that meeting. That person should have delayed the announcement by a few days rather than canceling it, and used that time to:</p>
+      <ul>
+        <li>Check whether the mathematicians' Codex data could have reached the model.</li>
+        <li>Add the missing citations.</li>
+        <li>Offer a coordinated release that credits both Buckmaster and Alpöge.</li>
+      </ul>
+      <div class="email">
+        <h4>Email</h4>
+        <p><em>Subject: Request to delay the Navier-Stokes announcement by a few days</em></p>
+        <p>After the 6 September meeting with Buckmaster, I'm asking that we move the noon announcement on 8 September back a few days rather than cancel it. We haven't confirmed whether Buckmaster's or Alpöge's Codex data could have reached the model during the run, and the proof is still missing citations to their work. Buckmaster has already objected to an announcement that leaves them out, and dropping Alpöge as a co-author to avoid a conflict of interest would break our duty to credit their work. I propose we use the delay to check whether their data could have reached the model, add the missing citations, and offer them a joint release that credits both of them. I'm copying Research Integrity and Legal so there is a record, and I can't sign off on the release until these steps are done.</p>
+      </div>
+
+      <h3>Horizon Post Office scandal</h3>
+      <h4>1. Legal or ethical?</h4>
+      <p>Illegal and unethical. Between 1999 and 2015, the Post Office used data from Horizon, its faulty accounting system, to prosecute more than 900 subpostmasters (the people who run local branches). It knew of bugs and of Fujitsu's ability to remotely change branch accounts, and it failed to disclose this to defendants. In 2021, the Court of Appeal quashed 39 convictions and called the prosecutions an "affront to the conscience of the court." Parliament later quashed convictions across the board in the Post Office (Horizon System) Offences Act 2024.</p>
+      <h4>2. Are there any moral issues?</h4>
+      <p>Yes. Many subpostmasters signed off on accounts they knew were wrong, or pleaded guilty to false accounting to avoid a theft charge. Some people see that as dishonest, while others see it as a reasonable choice made under pressure. People also disagree about whether Fujitsu engineers who were "just doing their jobs" are personally to blame. A third gray area is the subpostmaster contracts, which made them liable for every shortfall. Those contracts were legal, but many people have moral qualms about them.</p>
+      <h4>3. Which ACM principles?</h4>
+      <ul>
+        <li><strong>1.2 Avoid harm:</strong> People were jailed, bankrupted, and lost their homes over losses the system invented, even after the bugs were known.</li>
+        <li><strong>1.3 Be honest and trustworthy:</strong> The Post Office publicly insisted that Horizon was "robust" and denied that remote access existed. Both claims were false.</li>
+        <li><strong>2.4 Accept and provide appropriate professional review:</strong> The Post Office resisted independent scrutiny, including ending Second Sight's investigation in 2015.</li>
+        <li><strong>2.5 Give comprehensive and thorough evaluations of computer systems and their impacts, including analysis of possible risks:</strong> Known bugs, such as the 2010 receipts-and-payments mismatch, were never properly assessed for how they affected prosecutions.</li>
+        <li><strong>3.7 Recognize and take special care of systems that become integrated into the infrastructure of society:</strong> Horizon ran thousands of branches, and its output was treated as proof of guilt in court.</li>
+      </ul>
+      <h4>4. What do the four lenses say?</h4>
+      <ul>
+        <li><strong>Consequences:</strong> Wrongful convictions, bankruptcies, broken families, and several suicides far outweigh any savings from protecting Horizon's reputation.</li>
+        <li><strong>Duties:</strong> As prosecutor, the Post Office broke its duty to disclose evidence that could have cleared defendants.</li>
+        <li><strong>Character:</strong> A person with integrity would not keep telling courts and Parliament that a system was reliable while knowing it had defects.</li>
+        <li><strong>Fairness:</strong> Subpostmasters carried all the risk of a system they could not inspect, while the Post Office and Fujitsu kept control and avoided accountability.</li>
+      </ul>
+      <p>All four lenses find the choice <strong>wrong</strong>, which makes this a clear case of wrongdoing rather than a hard dilemma.</p>
+      <h4>5. Who decided, and who paid?</h4>
+      <p>Post Office executives and lawyers decided to prosecute and to defend Horizon. Fujitsu staff supplied the data and expert evidence behind those prosecutions.</p>
+      <p>Subpostmasters bore the risk without knowing it: they were told they were the only ones with problems, and they had no access to the error logs. The harm was severe, including prison, bankruptcy, illness, and suicide, and much of it cannot be undone. Convictions can be quashed and compensation paid, but lost years, reputations, and lives cannot be returned, and some victims died before they were cleared.</p>
+      <h4>6. Where should an engineer have acted?</h4>
+      <p>Steps 5–6, around 2010. Fujitsu knew of the receipts-and-payments mismatch bug while prosecutions, including Seema Misra's trial, were still going ahead. A Fujitsu engineer with that knowledge, especially one supplying evidence for prosecutions, should have put it in writing and proposed a better option:</p>
+      <ul>
+        <li>Disclose the bug.</li>
+        <li>Pause prosecutions that depended on Horizon data.</li>
+        <li>Audit the affected branches.</li>
+      </ul>
+      <p>If that failed, the next step was going around the chain of command to Fujitsu's legal team (step 6) and refusing to sign witness statements that called Horizon reliable (step 7).</p>
+      <div class="email">
+        <h4>Email</h4>
+        <p><em>Subject: Known Horizon defect affecting branch accounts used in prosecutions</em></p>
+        <p>We have confirmed a defect (the receipts-and-payments mismatch) that can create false shortfalls in branch accounts without the subpostmaster doing anything wrong. Branch data like this is currently being used as evidence in criminal cases, and as far as I know, defendants have not been told about the defect. I recommend that we notify Post Office Legal in writing straight away, identify every affected branch, and pause any witness statements that describe Horizon as reliable until that is done. I can't sign a statement on Horizon's integrity until this has been disclosed, and I'm copying Fujitsu Legal so there is a record.</p>
+      </div>
+    </div>
+  </section>
 </main>
 
 <footer class="sitefoot">
   <div class="sitefoot-inner">
-    <div class="sitefoot-nav"><a href="index.html">The Project</a><a href="team.html">Meet the Team</a><a href="meetings.html">Meetings and Decisions</a><a href="specification.html">Specification</a><a href="platform.html">Platform Selection</a><a href="architecture.html">Architecture</a><a href="metaphor.html">System Metaphor</a><a href="testplan.html">Test Plan</a><a href="deliverables.html">Deliverables Index</a><a href="handoff.html">Project Handoff</a><a href="documentation-plan.html">Documentation Plan</a><a href="timeline.html">Project Timeline</a><a href="resources.html">Related Links</a><a href="ethics.html">Ethics Writeups</a></div>
+    <div class="sitefoot-nav"><a href="index.html">The Project</a><a href="team.html">Meet the Team</a><a href="meetings.html">Meetings and Decisions</a><a href="specification.html">Specification</a><a href="platform.html">Platform Selection</a><a href="architecture.html">Architecture</a><a href="metaphor.html">System Metaphor</a><a href="testplan.html">Test Plan</a><a href="deliverables.html">Deliverables Index</a><a href="presentation-materials.html">Presentation Materials</a><a href="handoff.html">Project Handoff</a><a href="documentation-plan.html">Documentation Plan</a><a href="timeline.html">Project Timeline</a><a href="resources.html">Related Links</a><a href="ethics.html">Ethics Writeups</a></div>
     <p>Library Navigator. COMP 523 Software Engineering Laboratory, Department of
     Computer Science, UNC-Chapel Hill, Fall 2026.</p>
     <p class="updated small"></p>
