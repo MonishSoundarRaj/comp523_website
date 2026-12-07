@@ -214,6 +214,118 @@
    
    var JOURNAL = [
      {
+       date: "2026-12-06",
+       kind: "Milestone",
+       title: "COMP 523 final project submitted",
+       discussed: [
+         "Final project hand-in for the course: presentation, working software demo, project retrospective and lessons learned, client handoff tutorial, and Ethics Assignment 2."
+       ],
+       decided: [
+         "Submitted the COMP 523 final project hand-in."
+       ]
+     },
+     {
+       date: "2026-12-02",
+       kind: "Milestone",
+       title: "Ethics Assignment published",
+       discussed: [
+         "Report on the ethics of an assigned project, referencing principles of software ethics and law."
+       ],
+       decided: [
+         "Published the Ethics Assignment report."
+       ]
+     },
+     {
+       date: "2026-11-20",
+       kind: "Deliverable",
+       title: "Client hand-off plan",
+       discussed: [
+         "How the system's documentation and code are to be transferred to the client at the end of the semester."
+       ],
+       decided: [
+         "Finished the client hand-off plan."
+       ]
+     },
+     {
+       date: "2026-11-16",
+       kind: "Milestone",
+       title: "Hand-in checklist reviewed in class",
+       discussed: [
+         "Class session on the client videos.",
+         "Final hand-in checklist reviewed with the TA during the weekly meeting."
+       ]
+     },
+     {
+       date: "2026-11-06",
+       kind: "Deliverable",
+       title: "Documentation plan published",
+       discussed: [
+         "Documentation plan ahead of the November 13 course deadline."
+       ],
+       decided: [
+         "Published the documentation plan to the site ahead of the November 13 deadline."
+       ]
+     },
+     {
+       date: "2026-10-27",
+       kind: "Deliverable",
+       title: "Test plan published",
+       discussed: [
+         "Two parts: what we would test with unlimited time, and what we will test.",
+         "Automated unit tests with Vitest and pytest, regression testing before every merge, manual system tests, and acceptance testing with the client on December 2."
+       ],
+       decided: [
+         "Published the test plan covering Vitest and pytest unit tests, pre-merge regression checks, manual system tests, and client acceptance testing on December 2."
+       ]
+     },
+     {
+       date: "2026-10-01",
+       kind: "Deliverable",
+       title: "Platform selection evaluation published",
+       discussed: [
+         "Alternatives weighed for languages, front end, back end, database, data access, the AI layer, charting, hosting, and target environment, each with pros and cons and references, plus the four constraints placed by the client.",
+         "Two open decisions dependent on conversations with the client: the model provider and the hosting provider."
+       ],
+       decided: [
+         "Published the platform selection evaluation with model provider and hosting provider recorded as open pending client discussions."
+       ]
+     },
+     {
+       date: "2026-10-01",
+       kind: "Deliverable",
+       title: "Architecture diagram and system metaphor published",
+       discussed: [
+         "Client-server web application: a React interface in the browser, a Node.js application server, a Python AI service, and PostgreSQL.",
+         "Separation of what we build from the three inherited items: the client's dataset, the library resource websites, and the language model provider.",
+         "XP-style system metaphor: the reference desk, open at two in the morning."
+       ],
+       decided: [
+         "Published the architecture diagram and system metaphor."
+       ]
+     },
+     {
+       date: "2026-09-25",
+       kind: "Deliverable",
+       title: "Specification and team information published",
+       discussed: [
+         "Requirements, four user personas, user stories, workflows, and error-handling behavior alongside team roles and contact information."
+       ],
+       decided: [
+         "Published the specification and team information."
+       ]
+     },
+     {
+       date: "2026-09-24",
+       kind: "Milestone",
+       title: "Project website established",
+       discussed: [
+         "Initial public project site with navigation in the header and a page for each required section."
+       ],
+       decided: [
+         "Published the public project website."
+       ]
+     },
+     {
        date: "2026-09-24",
        kind: "Team meeting",
        title: "Team working session",
@@ -230,6 +342,61 @@
          "Publish the site with the specification and team information before Friday (Web & Documentation Lead).",
          "Confirm full names, UNC email addresses, and final role assignments (all members).",
          "Email the site URL to the professor once it is live (Project Manager)."
+       ]
+     },
+     {
+       date: "2026-09-18",
+       kind: "Decision D-1",
+       title: "The MVP is backed by the curated dataset; live fetching is deferred",
+       discussed: [
+         "First iteration using the client's curated dataset of roughly 467 records versus real-time retrieval over live library websites."
+       ],
+       decided: [
+         "The MVP is backed by the curated dataset; live fetching over live library websites is deferred to a later iteration, contingent on a cost estimate the client has offered to fund."
+       ]
+     },
+     {
+       date: "2026-09-18",
+       kind: "Decision D-2",
+       title: "Guided navigation is modeled on the NC DMV AI agent",
+       discussed: [
+         "Giving one instruction at a time and waiting for confirmation before advancing versus handing the user a link and a paragraph of text."
+       ],
+       decided: [
+         "Guided navigation is modeled on the NC DMV AI agent."
+       ]
+     },
+     {
+       date: "2026-09-18",
+       kind: "Decision D-3",
+       title: "Answers are governed by confidence-based guardrails",
+       discussed: [
+         "Handling high-confidence answers versus medium- and low-confidence answers and uncertain queries."
+       ],
+       decided: [
+         "High-confidence answers are served directly; medium and low confidence answers are flagged, cited, and routed toward a human librarian; the assistant is permitted to say it does not know."
+       ]
+     },
+     {
+       date: "2026-09-18",
+       kind: "Decision D-4",
+       title: "The deliverable is a working proof of concept",
+       discussed: [
+         "Semester deliverable scope: functioning software with working code versus a prototype or clickable mockup."
+       ],
+       decided: [
+         "The deliverable is a working proof of concept."
+       ]
+     },
+     {
+       date: "2026-09-18",
+       kind: "Milestone",
+       title: "Client kickoff: scope and feature set agreed",
+       discussed: [
+         "Core feature set for the project."
+       ],
+       decided: [
+         "Core features established: ZIP-based resource discovery ranked by proximity, guided access navigation, local activity information, confidence guardrails, a librarian admin panel, and responsive design."
        ]
      },
      {
